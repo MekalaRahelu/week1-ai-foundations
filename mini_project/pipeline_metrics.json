@@ -1,0 +1,13 @@
+{
+    "best_model_name": "LinearRegressionModel",
+    "lr_metrics": {
+        "MSE": 1.9084864283060923,
+        "R2": 0.8350322474017613
+    },
+    "knn_metrics": {
+        "MSE": 3.823867294117645,
+        "R2": 0.6694685461796099
+    },
+    "num_records_train": 133,
+    "num_records_test": 34
+}

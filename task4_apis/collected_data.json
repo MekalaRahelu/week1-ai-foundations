@@ -1,0 +1,49 @@
+{
+    "collected_at": "2026-06-27T23:38:18.901445",
+    "weather_raw": {
+        "latitude": 12.970123,
+        "longitude": 77.56364,
+        "generationtime_ms": 0.0438690185546875,
+        "utc_offset_seconds": 19800,
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "elevation": 910.0,
+        "current_units": {
+            "time": "iso8601",
+            "interval": "seconds",
+            "temperature_2m": "\u00b0C",
+            "relative_humidity_2m": "%",
+            "wind_speed_10m": "km/h"
+        },
+        "current": {
+            "time": "2026-06-27T23:30",
+            "interval": 900,
+            "temperature_2m": 21.7,
+            "relative_humidity_2m": 95,
+            "wind_speed_10m": 10.0
+        }
+    },
+    "aqi_raw": {
+        "latitude": 13.0,
+        "longitude": 77.600006,
+        "generationtime_ms": 0.06437301635742188,
+        "utc_offset_seconds": 19800,
+        "timezone": "Asia/Kolkata",
+        "timezone_abbreviation": "GMT+5:30",
+        "elevation": 910.0,
+        "current_units": {
+            "time": "iso8601",
+            "interval": "seconds",
+            "pm2_5": "\u03bcg/m\u00b3",
+            "pm10": "\u03bcg/m\u00b3",
+            "carbon_monoxide": "\u03bcg/m\u00b3"
+        },
+        "current": {
+            "time": "2026-06-27T23:30",
+            "interval": 3600,
+            "pm2_5": 9.6,
+            "pm10": 11.0,
+            "carbon_monoxide": 367.0
+        }
+    }
+}

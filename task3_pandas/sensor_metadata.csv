@@ -1,0 +1,4 @@
+Sensor_ID,Location,Sensor_Type,Install_Date
+S_101,Server_Room_A,Temperature,2024-01-15
+S_102,Server_Room_B,Humidity,2024-03-22
+S_103,Storage_Room,Temperature,2025-05-10
